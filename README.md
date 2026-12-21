@@ -1,63 +1,102 @@
-# 👋 Hi, I'm Dewmith Ratnayake
+\<!-- Header -->
 
-### Software Engineering | AI & Agentic Systems | Web Development & Mobile Applications
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:183B32&height=180&section=header&text=Dewmith%20Ratnayake&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=Building%20Applications%20%7C%20Exploring%20AI%20%7C%20Creating%20Solutions&descSize=14&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:101820,100:183B32\&height=180\&section=header\&text=Dewmith%20Ratnayake\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=42\&desc=Building%20Applications%20%7C%20Exploring%20AI%20%7C%20Creating%20Solutions\&descSize=14\&descAlignY=65\&animation=fadeIn)" width="100%" alt="Dewmith Ratnayake profile banner"/>
+
+### Web & Mobile Development | AI-Powered Solutions | Automation & Cloud Technologies
+
+
+
+\</div>
+
+---
+
+## 👋 About Me
 
 I'm a Software Engineering student at **NSBM Green University**, interested in building practical software solutions, intelligent applications, and systems that solve real-world problems.
 
 I enjoy exploring the intersection of software engineering and artificial intelligence, particularly AI-powered applications, intelligent agents, and automation.
 
+- 🎓 Studying Software Engineering at NSBM Green University.
+- 💻 Interested in developing web and mobile applications.
+- 🤖 Exploring AI, agentic systems, RAG, and intelligent automation.
+- 🛠️ Enjoy working across application development, backend systems, and databases.
+- 🌱 Always learning and exploring new technologies.
+
 ---
 
-##  About Me
+## 🎯 Areas of Focus
 
--  Studying Software Engineering at NSBM Green University.
--  Interested in developing web and mobile applications.
--  Exploring AI, agentic systems, RAG, and intelligent automation.
--  Enjoy working across application development, backend systems, and databases.
--  Always learning and exploring new technologies.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-##  Areas of Focus
+**🤖 Artificial Intelligence**
 
-- Artificial Intelligence & Agentic Systems
-- Web Application Development
-- Mobile Application Development
-- Backend Development & API Design
-- Database Design & Integration
-- Software Engineering & System Design
+AI integration, intelligent applications and RAG.
 
-##  Technologies & Tools
+\</td> \<td width="50%" valign="top">
+
+**🌐 Web Development**
+
+Modern websites and full-stack web applications.
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+**📱 Mobile Development**
+
+Cross-platform mobile application development.
+
+\</td> \<td width="50%" valign="top">
+
+**⚙️ Backend & Systems**
+
+APIs, databases, automation and system design.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🧰 Technologies & Tools
+
+\<div align="center">
 
 **Programming Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js" alt="Python and JavaScript" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)" alt="Python and JavaScript"/>
+
+\<br/>
 
 **Frameworks & Runtimes**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,flutter" alt="React, Vite, Node.js, Express and Flutter" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=react,vite,nodejs,express,flutter](https://skillicons.dev/icons?i=react,vite,nodejs,express,flutter)" alt="React, Vite, Node.js, Express and Flutter"/>
+
+\<br/>
 
 **Databases & Backend Services**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,firebase" alt="MongoDB and Firebase" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=mongodb,postgres,firebase](https://skillicons.dev/icons?i=mongodb,postgres,firebase)" alt="MongoDB, PostgreSQL and Firebase"/>
+
+\<br/>
 
 **Cloud & DevOps**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,docker" alt="Microsoft Azure and Docker" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=azure,docker](https://skillicons.dev/icons?i=azure,docker)" alt="Azure and Docker"/>
+
+\<br/>
 
 **Development Tools & Web Technologies**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css" alt="Git, GitHub, Visual Studio Code, HTML and CSS" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,html,css](https://skillicons.dev/icons?i=git,github,vscode,html,css)" alt="Git, GitHub, VS Code, HTML and CSS"/>
 
-##  Currently Exploring
+\</div>
+
+---
+
+## 🌱 Currently Exploring
 
 - AI-powered application development
 - Agentic AI and intelligent workflows
@@ -67,4 +106,10 @@ I enjoy exploring the intersection of software engineering and artificial intell
 
 ---
 
-*Thanks for visiting my profile! Feel free to explore my repositories.*
+\<div align="center">
+
+*Thanks for visiting my profile!*
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:183B32,100:101820&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:183B32,100:101820\&height=65\&section=footer)" width="100%" alt="Decorative footer"/>
+
+\</div>
